@@ -18,8 +18,13 @@
         "name": "next"
       }
     ],
-    "paths": {
-      "@/*": ["./*"]
+    /* 
+    Alteração:
+      Caminho ajustado para usar a pasta src
+      para organização do projeto
+    */
+      "paths": {
+      "@/*": ["./src/*"]
     }
   },
   "include": [
