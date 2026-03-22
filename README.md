@@ -20,7 +20,7 @@ Antes de rodar o projeto, é necessário ter instalado:
 
 1. Clonar o repositório:
 
-git clone https://github.com/ecomed-app/ecomed-frontend.git
+git clone https://github.com/BaianoCoreano/ecomed-frontend.git
 
 2. Acessar a pasta do projeto:
 
@@ -67,7 +67,7 @@ src/
 
 ## Repositório
 
-https://github.com/ecomed-app/ecomed-frontend
+https://github.com/BaianoCoreano/ecomed-frontend.git
 
 ## Autor
 
